@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1779259811 source:c:\users\elev\desktop\puiac\game of life\main.cpp
+	<iostream>
+	<cstring>
+	<chrono>
+	<thread>
+
